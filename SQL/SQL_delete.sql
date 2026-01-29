@@ -1,0 +1,1 @@
+DELETE FROM PATIENT WHERE Patient_id = 4003;

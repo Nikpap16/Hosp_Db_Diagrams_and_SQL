@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5F740581-21A4-F3B8-C4B1-86DCCA0CB505" name="PRESCRIPTION_ITEM">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:15:00 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Prescription_id" id="DA1D0021-8CC5-66E1-FD5E-B387EF0042B7">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:15:08 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Drug_code" id="127D17FB-1B1A-7BA1-33D4-2441475E829D">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:15:52 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Quantity" id="D92F47E2-F8E9-79F7-16A9-0E0E13158991">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:16:27 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Dosage" id="F5C93095-DE6C-8F3B-827A-7D9CEA3E5FB1">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:16:46 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Prescription_id1" id="2F3CB987-4D68-DE6B-308A-AD55860507BA">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:39:37 UTC</createdTime>
+<generatorID>B4A76572-1416-7103-ADA8-012A0273019E</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<referedAttribute>65C4AA8D-FA62-9B64-431E-5CE788757078</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B6FFFB62-238A-9C04-78D5-71928E969277" name="PRESCRIPTION_ITEM PK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:15:27 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DA1D0021-8CC5-66E1-FD5E-B387EF0042B7</attributeRef>
+<attributeRef>127D17FB-1B1A-7BA1-33D4-2441475E829D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

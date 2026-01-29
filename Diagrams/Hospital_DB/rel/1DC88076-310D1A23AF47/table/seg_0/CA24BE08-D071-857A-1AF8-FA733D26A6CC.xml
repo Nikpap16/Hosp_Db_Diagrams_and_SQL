@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CA24BE08-D071-857A-1AF8-FA733D26A6CC" name="PRESCRIPTION_ITEM">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>5F740581-21A4-F3B8-C4B1-86DCCA0CB505</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Prescription_id" id="EC884D5D-F781-3F14-7C47-08527B2E3733">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>DA1D0021-8CC5-66E1-FD5E-B387EF0042B7</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Drug_code" id="543B66E7-9D23-B0CF-949E-66084B85A615">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>127D17FB-1B1A-7BA1-33D4-2441475E829D</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Quantity" id="4CD0CF5A-D39B-5FD6-3A2C-2871B90C119D">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>D92F47E2-F8E9-79F7-16A9-0E0E13158991</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Dosage" id="9315CAC8-624A-4544-8150-B0505FB8C40E">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>F5C93095-DE6C-8F3B-827A-7D9CEA3E5FB1</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRESCRIPTION_Prescription_id" id="23170EC3-E508-6AF4-713F-A5D937C75A93">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>2F3CB987-4D68-DE6B-308A-AD55860507BA</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="633BFD73-07B6-48D2-5501-71E453EF63E8" referredColumn="F31B8DD3-34D2-AAB4-3623-7CA685450C18"/>
+</associations>
+</Column>
+<Column name="DRUG_DRUG_ID" id="F6450247-D98E-5162-2BC0-BFE0DCFFFBD4">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BD7A1AF9-5578-5780-D92D-49E3A606E1D3" referredColumn="B7F7CEF1-383A-87BD-83DF-671BEB149FD1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3DA0986F-F217-120A-7A82-7C31BB3C9F82" name="PRESCRIPTION_ITEM_PK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>B6FFFB62-238A-9C04-78D5-71928E969277</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EC884D5D-F781-3F14-7C47-08527B2E3733"/>
+<colUsage columnID="543B66E7-9D23-B0CF-949E-66084B85A615"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="855DF9DD-FFDA-9FF9-B3C0-9128B47AA9C0" name="PRESCRIPTION_ITEM_PRESCRIPTION_FK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>B4A76572-1416-7103-ADA8-012A0273019E</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23170EC3-E508-6AF4-713F-A5D937C75A93"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F69E86D4-2F05-1304-2C73-E816BE01DC38" name="PRESCRIPTION_ITEM_DRUG_FK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>0205DD8C-B080-1F05-6422-79FEDB4BB7AA</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6450247-D98E-5162-2BC0-BFE0DCFFFBD4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

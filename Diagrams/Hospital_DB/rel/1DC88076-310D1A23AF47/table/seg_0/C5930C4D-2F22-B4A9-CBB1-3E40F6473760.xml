@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C5930C4D-2F22-B4A9-CBB1-3E40F6473760" name="NURSE">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>2C2B5ACC-E67A-6238-DE91-ACF5DA98D57B</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Nurse_id" id="92178979-35FC-4713-094A-E6B06988613E">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>D07163C3-CCC0-8B02-242F-2E55B70A24C3</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SSN_N" id="35659CFA-8955-7B03-AC69-290DD4362E0D">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>9A1031C1-1F39-00D4-9366-2E2C6910FDEE</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="First_name_N" id="1BC9B915-3C37-AA6F-EEE2-28FB5A5EFC7C">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>BAE3362C-8389-A025-97B7-9E6DFC143B1C</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Surname_N" id="769C126A-7646-523E-60A3-A01E86990D50">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>D17C7328-0A12-67F4-8C00-E226E9B10F96</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Birth_date_N" id="C7072AC2-C9AE-C757-9B06-E3CBAA0772D0">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>509309C8-02F7-DF88-89B0-C0C8B27CD472</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Address" id="84ACEE23-9440-7EC0-663F-2C51E4D889D3">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>F63DC91D-293C-2C56-7E51-0101247BFC91</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="WARD_Ward_id" id="479204D3-0798-0744-BC61-D5355FB0402F">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>902EFA65-8A86-2EDF-7670-411B4E0A6E53</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="84B69A45-730B-9B4E-664B-445949F9CCDB" referredColumn="8C44E6BF-5286-CAD7-7D07-193A57732DA3"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EEBB3A6C-F875-5909-3D2D-BA0A2DA3AF82" name="NURSE_PK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>158DA395-9ACE-DD35-E43E-9D41CC312CD1</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="92178979-35FC-4713-094A-E6B06988613E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9532F047-6110-3F6A-EC7D-EE3BD90877E2" name="NURSE_WARD_FK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>1BA74FCE-C521-C073-EA02-C6931BC013F2</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="479204D3-0798-0744-BC61-D5355FB0402F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

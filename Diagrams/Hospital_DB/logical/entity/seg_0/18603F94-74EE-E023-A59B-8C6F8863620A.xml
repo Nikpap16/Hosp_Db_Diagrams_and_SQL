@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="18603F94-74EE-E023-A59B-8C6F8863620A" name="DRUG">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:21:44 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Drug_code" id="1B3A410F-CA7C-6B1C-345D-EA376183A2D2">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:21:49 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Drug_name" id="A057DB4E-0890-1BB4-5E6C-B9BB374A39DE">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:24:12 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Reccommended_dosage" id="B58A8583-8C98-9121-7B7E-5A90632DDBD9">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:24:41 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

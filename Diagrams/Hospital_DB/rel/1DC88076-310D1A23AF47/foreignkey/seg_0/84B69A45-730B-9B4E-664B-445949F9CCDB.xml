@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="84B69A45-730B-9B4E-664B-445949F9CCDB" containerWithKeyObject="C5930C4D-2F22-B4A9-CBB1-3E40F6473760" localFKIndex="9532F047-6110-3F6A-EC7D-EE3BD90877E2" name="NURSE_WARD_FK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>1BA74FCE-C521-C073-EA02-C6931BC013F2</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<referredTableLongName>WARD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A75508B4-6CCB-0768-CAFD-4622AAB060D2</referredTableID>
+<keyObject>A600D896-0D6E-EA1D-A5D0-BF493F1FDA83</keyObject>
+<referredKeyID>A600D896-0D6E-EA1D-A5D0-BF493F1FDA83</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Ward_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

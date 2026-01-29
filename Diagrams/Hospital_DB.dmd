@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Hospital_DB" id="D7E668BF-B792-923D-03C0-7610B26E1624" version="3.5">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 18:38:20 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>D7E668BF-B792-923D-03C0-7610B26E1624</designId>
+</OSDM_Design>

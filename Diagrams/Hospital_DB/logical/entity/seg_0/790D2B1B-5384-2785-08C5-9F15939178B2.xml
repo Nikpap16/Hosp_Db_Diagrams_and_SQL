@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="790D2B1B-5384-2785-08C5-9F15939178B2" name="PRESCRIPTION">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:08:38 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Prescription_id" id="65C4AA8D-FA62-9B64-431E-5CE788757078">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:09:01 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Prescription_date" id="10FF346C-3BFD-45AB-6889-C6457CFD69A7">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:09:16 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Hospitalization_id" id="6BCDEC4B-F2B6-939A-F348-C5EDCAB45E6F">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:39:11 UTC</createdTime>
+<generatorID>5D9F1AB3-9976-E7C7-0195-1BF6DEE4E69F</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<referedAttribute>46E919E5-089D-CB1B-51F6-0FB3D7BAAA04</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Patient_id" id="9D25E089-787B-54C2-4472-58B495A04BDF">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:39:11 UTC</createdTime>
+<generatorID>5D9F1AB3-9976-E7C7-0195-1BF6DEE4E69F</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<referedAttribute>035C63C4-0102-A4D0-5E85-63672FF409E0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A239CF57-2D4C-7F96-D7C7-2CA34C0720E6" name="PRESCRIPTION PK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:14:22 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>65C4AA8D-FA62-9B64-431E-5CE788757078</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,1 @@
+UPDATE Ward SET wing_id = 2 WHERE ward_id=101;

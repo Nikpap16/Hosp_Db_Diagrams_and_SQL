@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_5" directorySegmentName="seg_0" id="D103824E-583F-9453-7D3E-3326F00F74CF">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:39:00 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<sourcePk>F90E475F-FAFF-D8AA-B563-C08535782D0A</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B82E4C13-F94C-9913-D2B9-9FA751D68745</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E9E76C65-E8BD-C331-5D12-886369DA0203</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

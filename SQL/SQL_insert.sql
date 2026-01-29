@@ -1,0 +1,2 @@
+INSERT INTO DOCTOR VALUES (357, 'Nikolaos', 'Paschalidis', 'Cardiologist', '7-12-1987',0609016327);
+INSERT INTO DOCTOR VALUES (358, 'Konstantinos', 'Georgiadis', 'Pneumonologist', '13-08-1990', 0606124584);

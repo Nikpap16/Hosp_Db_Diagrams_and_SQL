@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6BEE2825-2D96-4DFC-A7D5-52099BAD65A7" name="DOCTOR_NUMBER">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>9FBB6917-DF90-1C34-BA54-298A26F7AA1D</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Doctor_id" id="247C2CFF-4D3B-7C70-DE71-BE928A9CDDAE">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>986E4827-8430-59DD-9863-64D5306005F9</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Phone_number_D" id="AB3C9A41-EB19-08BA-750F-F50349C2613E">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>2BD36D5C-6D05-4D0C-3A12-90FDB47ED553</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DOCTOR_Doctor_id" id="F8CB75F2-EBB0-718D-D3A8-2B04B09AF666">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>9DF8C7AC-84E4-7FB1-B048-E0B8D1D47786</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0BEC5A5A-F9DE-2D4C-B567-56A73AAD1681" referredColumn="C9D61680-0B62-E93D-F3FF-AA9FCC0868CA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A2DA0E2A-8FCE-38ED-2CB1-B520BFBE249D" name="DOCTOR_NUMBER_PK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>45349392-1723-52BC-CEFC-A36DB10790D2</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="247C2CFF-4D3B-7C70-DE71-BE928A9CDDAE"/>
+<colUsage columnID="AB3C9A41-EB19-08BA-750F-F50349C2613E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="666BF1BE-D9FA-54F1-A013-3F1FAA16DF55" name="DOCTOR_NUMBER_DOCTOR_FK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>958C740E-978D-072A-0D94-19A792DEB439</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F8CB75F2-EBB0-718D-D3A8-2B04B09AF666"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

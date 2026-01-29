@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1BC53A25-9BFC-08E3-6A53-4C3BE9C911CA" name="NURSE_NUMBER">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 18:52:35 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Nurse_id" id="4B56D518-4A90-5849-4BBF-21F86384CFFD">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 18:53:34 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phone_number_N" id="376830DF-C825-0109-0BF0-FC6DA487DF68">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 18:53:48 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nurse_id1" id="90E737DB-AE8C-E5B0-48B1-695B0AE3BD48">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:38:32 UTC</createdTime>
+<generatorID>9F188064-B963-A9C2-9F3B-D6728209E49F</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<referedAttribute>D07163C3-CCC0-8B02-242F-2E55B70A24C3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A7B3CFFD-2221-DEC2-1B4A-BA470C3045E0" name="NURSE_NUMBER PK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 18:53:37 UTC</createdTime>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<engineerTo>
+<item key="1DC88076-0D5E-384A-86B7-310D1A23AF47" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4B56D518-4A90-5849-4BBF-21F86384CFFD</attributeRef>
+<attributeRef>376830DF-C825-0109-0BF0-FC6DA487DF68</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

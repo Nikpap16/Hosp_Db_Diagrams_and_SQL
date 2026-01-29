@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="080F051E-42A7-9796-0541-6615B9D805B3" name="PRESCRIPTION">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>790D2B1B-5384-2785-08C5-9F15939178B2</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Prescription_id" id="F31B8DD3-34D2-AAB4-3623-7CA685450C18">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>65C4AA8D-FA62-9B64-431E-5CE788757078</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Prescription_date" id="412FB504-5171-D702-4394-D28DDDC7BB17">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>10FF346C-3BFD-45AB-6889-C6457CFD69A7</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HOSPITALIZATION_Hospitalization_id" id="60C23ADC-2145-3DEF-E5BE-FA67749A8D37">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>6BCDEC4B-F2B6-939A-F348-C5EDCAB45E6F</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5FBC5E13-637D-ECB2-199B-23225D89887D" referredColumn="E9EC3348-8593-EF8A-642D-06755F4E891F"/>
+</associations>
+</Column>
+<Column name="HOSPITALIZATION_PATIENT_Patient_id" id="A52A2C77-E727-4521-68DD-227A37EABC5F">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>9D25E089-787B-54C2-4472-58B495A04BDF</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5FBC5E13-637D-ECB2-199B-23225D89887D" referredColumn="6C9A341E-6726-53AD-5077-F741C9C97B59"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FBDCD495-AA7D-3640-8005-19091D6AB5DE" name="PRESCRIPTION_PK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>A239CF57-2D4C-7F96-D7C7-2CA34C0720E6</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F31B8DD3-34D2-AAB4-3623-7CA685450C18"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="605EA685-981C-C6E5-8631-58CE790C2DA2" name="PRESCRIPTION_HOSPITALIZATION_FK">
+<createdBy>Lenovo</createdBy>
+<createdTime>2026-01-29 19:42:51 UTC</createdTime>
+<generatorID>5D9F1AB3-9976-E7C7-0195-1BF6DEE4E69F</generatorID>
+<ownerDesignName>Hospital_DB</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="60C23ADC-2145-3DEF-E5BE-FA67749A8D37"/>
+<colUsage columnID="A52A2C77-E727-4521-68DD-227A37EABC5F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
